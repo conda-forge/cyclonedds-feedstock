@@ -1,5 +1,5 @@
 context:
-  version: "11.1.0"
+  version: "11.1.1"
 
 package:
   name: cyclonedds
@@ -7,7 +7,7 @@ package:
 
 source:
   url: "https://github.com/eclipse-cyclonedds/cyclonedds/archive/${{ version }}.tar.gz"
-  sha256: ac1a07cfd58da678d9ba2dc215863c6e3bc2afdd30295b241f5ed99818188182
+  sha256: b0cf798edaf507c955a1591fccca223bad8044b6ef2fd60ef8c6c68f601fec0b
 
 build:
   number: 0
