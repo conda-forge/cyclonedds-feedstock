@@ -9,9 +9,11 @@ package:
 source:
   url: "https://github.com/eclipse-cyclonedds/cyclonedds/archive/${{ version }}.tar.gz"
   sha256: ec3ec898c52b02f939a969cd1a276e219420e5e8419b21cea276db35b4821848
+  patches:
+    - patches/single-receive-thread.patch
 
 build:
-  number: 0
+  number: 1
   script:
     - if: win
       then: |
